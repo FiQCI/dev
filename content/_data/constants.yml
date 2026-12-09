@@ -273,6 +273,10 @@ cookie_consent:
     - text: |-
         Aalto Q20 status is currently unreliable and might report online when the device is actually offline. We are working on fixing this issue. Apologies for the inconvenience.
       type: warning
+    - text: |-
+        LUMI-Q VLQ will be unavailable until early January 2027 due to a security incident. Click this alert for more information.
+      link: "https://docs.it4i.cz/en/docs/clusters/vlq/calibration_health"
+      type: warning
 
   tools:
     - name: FiQCI-EMS
